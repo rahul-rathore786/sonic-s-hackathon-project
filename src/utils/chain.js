@@ -85,6 +85,19 @@ export const NETWORKS = {
     rpcUrls: ["https://rpc.test2.btcs.network"],
     blockExplorerUrls: ["https://scan.test2.btcs.network"],
   },
+  // add sonic testnet
+  SONIC_TESTNET: {
+    chainId: "0x3909",
+    chainIdDecimal: 14601,
+    chainName: "Sonic Testnet",
+    nativeCurrency: {
+      name: "Sonic",
+      symbol: "SONIC",
+      decimals: 18,
+    },
+    rpcUrls: ["https://rpc.testnet.soniclabs.com"],
+    blockExplorerUrls: ["https://testnet.soniclabs.com/"],
+  },
 };
 
 /**
